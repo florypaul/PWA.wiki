@@ -10,5 +10,5 @@ These features were hard to achieve in web application in the past, but now a da
 
 ## 3 main words to summarize progressive web apps
 1. Be **reliable**- which means web app should load fast and provide offline functionality 
-2. Fast - not just load fast, but also when it run - App should respond quickly to user actions, provide animations
-3. Engaging - We want our users to bring them back, we offer push notifications to inform them even if the application is closed
+2. **Fast** - not just load fast, but also when it run - App should respond quickly to user actions, provide animations
+3. **Engaging** - We want our users to bring them back, we offer push notifications to inform them even if the application is closed
