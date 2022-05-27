@@ -15,6 +15,7 @@
 
 ### What can we add inside manifest.json file . We can add properties like  - https://developer.mozilla.org/en-US/docs/Web/Manifest/display 
 `{`
+
 `"name": "Name to our PWA", - long name of app (eg on splashscreen)`
 
 `"short_name" : "Short PWA",  - short name of the app (below icon)`
