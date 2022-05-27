@@ -16,17 +16,29 @@
 ### What can we add inside manifest.json file . We can add properties like  - https://developer.mozilla.org/en-US/docs/Web/Manifest/display 
 `{`
 `"name": "Name to our PWA", - long name of app (eg on splashscreen)`
+
 `"short_name" : "Short PWA",  - short name of the app (below icon)`
+
 `"start_url" : "/index.html",  - Which page to load on startup`
+
 `"scope":".",  - which pages are included in PWA experience. dot (.) means all pages`
+
 `"display" : "standalone/fullscree/minmal-ui/browser",  - should it look like standalone app (hide browser url)`
+
 `"background_color":"#fff", - background whilst loading and on Splashscreen`
+
 `"theme_color":"", - on top bar in task switcher`
+
 `"description":"Keep running ",  - Description about your app`
+
 `"dir":"ltr",  - read direction of your app - left to right`
+
 `"lang":"en-US",  - main language of app`
+
 `"orientation":"portrait-primary", - set and enforce default`
+
 `"icons:"[_]",  - configure icons on homepage and other place`
+
 `"related_applications":"[]",  if there is native app that are installable`
 
 `}`
