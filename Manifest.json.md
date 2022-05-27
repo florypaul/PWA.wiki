@@ -1,0 +1,1 @@
+1. Web App Manifest - just one file which makes your web app installable 
